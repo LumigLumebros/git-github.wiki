@@ -1,0 +1,1 @@
+la automatizacion funciona de la siguiente manera ->
